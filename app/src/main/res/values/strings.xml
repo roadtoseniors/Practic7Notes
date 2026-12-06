@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="settings_title">Настройки</string>
+    <string name="edit_title">Заметка</string>
+
+    <string name="search_hint">Поиск по заголовку</string>
+    <string name="add_note">Новая заметка</string>
+    <string name="settings">Настройки</string>
+    <string name="empty_notes">Заметок нет</string>
+    <string name="pinned_title">📌 %1$s</string>
+
+    <string name="title_hint">Заголовок</string>
+    <string name="text_hint">Текст заметки</string>
+    <string name="counter_zero">0 / 500</string>
+    <string name="counter">%1$d / %2$d</string>
+    <string name="pinned_check">Закрепить</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+
+    <string name="error_empty_title">Введите заголовок</string>
+    <string name="error_empty_text">Нечем делиться: текст пустой</string>
+    <string name="error_no_app">Нет подходящего приложения</string>
+
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="sort_by_title">Сортировать по названию</string>
+</resources>

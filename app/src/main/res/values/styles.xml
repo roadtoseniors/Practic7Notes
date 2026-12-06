@@ -1,0 +1,25 @@
+<resources>
+    <!-- 1. Заголовок заметки -->
+    <style name="NoteTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- 2. Текст заметки -->
+    <style name="NoteText">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- 3. Кнопка (наследует системный стиль через parent) -->
+    <style name="ScreenButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+
+    <!-- 4. Счётчик (наследует NoteText через точку) -->
+    <style name="NoteText.Counter">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:gravity">end</item>
+    </style>
+</resources>
